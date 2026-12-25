@@ -20,7 +20,7 @@ A **bilingual (EN/FR) AI & NLP tool** that analyzes central bank statements, mac
 
 ### Quick Start
 ```bash
-git clone https://github.com/Souhill/ai-econ-brief.git
+git clone https://github.com/youcef-data/ai-econ-brief.git
 cd ai-econ-brief
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
@@ -54,7 +54,7 @@ Un **outil IA et TAL bilingue (FR/EN)** qui analyse les communiqués de banques 
 
 ### Lancement rapide
 ```bash
-git clone https://github.com/Souhill/ai-econ-brief.git
+git clone https://github.com/youcef-data/ai-econ-brief.git
 cd ai-econ-brief
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
